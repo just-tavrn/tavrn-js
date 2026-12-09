@@ -46,7 +46,7 @@ jobs:
           persist-credentials: false
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
       # No Actions cache in a release build.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
       - name: Tag matches the package versions
@@ -114,7 +114,7 @@ jobs:
           persist-credentials: false
       # No registry-url: it would write an .npmrc with `_authToken=${NODE_AUTH_TOKEN}`, which npm keeps as a literal
       # token when the variable is unset. Trusted publishing needs no token; npmjs.org is npm's default registry.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
       - name: npm supports trusted publishing
