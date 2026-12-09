@@ -16,5 +16,10 @@ minimumReleaseAgeExclude:
 # js-yaml: @hey-api/json-schema-ref-parser pins js-yaml 4.2.0 exactly, which has three high advisories
 # (GHSA-52cp-r559-cp3m, GHSA-5p4m-2wfm-xmqj, GHSA-2883-xcg3-v3hh: CPU exhaustion). 4.3.2 is the fixed release of the
 # same major with the same API; it only runs in the SDK generator (dev dependency), never in the published packages.
+# cross-spawn: @hey-api/shared pins cross-spawn 7.0.6 exactly, which has one critical and two high advisories
+# (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f: argument/command injection on Windows). 7.1.2 is the
+# fixed release of the same major with the same API; it only runs in the SDK generator (dev dependency), never in the
+# published packages.
 overrides:
   "js-yaml@>=4.0.0 <4.3.2": "^4.3.2"
+  "cross-spawn@>=7.0.0 <7.1.1": "^7.1.2"
